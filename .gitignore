@@ -1,0 +1,13 @@
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude
+.claude/
+
+# Configuración local (si se externaliza en el futuro)
+config.local.php
